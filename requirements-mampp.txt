@@ -1,0 +1,6 @@
+torch
+transformers>=4.43
+sentence-transformers   # dense retrieval + reranker (optional; falls back to BM25)
+numpy
+datasets                # only for `prepare`
+openai                  # only if using openai:<model> specs / vLLM server
